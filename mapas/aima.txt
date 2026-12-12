@@ -1,0 +1,5 @@
+# Mapa da Figura 7.2 do livro (AIMA). Primeira linha = y=4 (topo).
+. . . P
+W G P .
+. . . .
+. . P .

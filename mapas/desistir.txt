@@ -1,0 +1,5 @@
+# Ha brisa ja na casa inicial: nao ha como provar que algum movimento e seguro.
+. G . .
+. . . .
+P . . W
+. P . .

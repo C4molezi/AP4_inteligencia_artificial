@@ -1,0 +1,5 @@
+# Mapa simples: o ouro esta perto e o caminho e seguro.
+W . . P
+. . . .
+. . P .
+. G . .

@@ -1,0 +1,6 @@
+# Mapa 5x5 (as regras devem funcionar para qualquer n).
+. . P . .
+. . . . .
+. . . P G
+. . . . .
+. . . W .
